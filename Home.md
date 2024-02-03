@@ -28,7 +28,7 @@ Tracing.Stop();
 Tracing.AddMetaData( "game", "Grubs" );
 
 // Built-in saving methods.
-Tracing.CopyToClipboard() // Copies all data to your clipboard. Can only be used client-side.
+Tracing.CopyToClipboard() // Copies all data to your clipboard.
 Tracing.SaveToFile( "trace.json", FileSystem.Data ); // Saves all data to a file on the system.
 var memoryStream = Tracing.GetStream() // Gets a stream of the trace data for you to use however you want.
 
